@@ -2480,7 +2480,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ========================================================================
-vite@7.3.7
+vite@7.3.8
 Package: node_modules/vite
 License identifier: MIT
 Shipped contribution: Generated JavaScript modulepreload and import preload helpers
